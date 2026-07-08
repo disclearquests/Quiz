@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <title>QuizApp</title>
+        <link rel="stylesheet" href="quizstyle.css">
+    </head>
+    <body>
+        <div class="card">
+        <div id="start_screen">
+            <h1>Welcome to the quiz</h1>
+            <button id="start_button">Start</button>
+        </div>
+        <div id="quiz_screen">
+            <div id="questionandoption">
+                <p id="question"></p>
+                <input type="radio" id="op1" name="q" value="op1">
+                <label id="label1" for="op1"></label><br>
+                <input type="radio" id="op2" name="q" value="op2">
+                <label id="label2" for="op2"></label><br>
+                <input type="radio" id="op3" name="q" value="op3">
+                <label id="label3" for="op3"></label><br>
+                <input type="radio" id="op4" name="q" value="op4">
+                <label id="label4" for="op4"></label><br>
+                <button id="next_button">Next</button>
+            </div>
+        </div>
+        <div id="result_screen">
+            <h1>Results</h1>
+            <p id="result"></p>
+            <button id="reset_button">Reset</button>
+        </div>
+        </div>
+    </body>
+    <script src="quizlogic.js"></script>
+</html>
